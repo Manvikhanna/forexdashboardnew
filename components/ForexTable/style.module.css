@@ -1,0 +1,240 @@
+.tableWrapper {
+  width: 100%;
+  background-color: #0f0f0f;
+  display: flex;
+  flex-direction: column;
+}
+
+.forexCard {
+  width: 100%;
+  padding: 16px 20px;
+  border-bottom: 1px solid #1a1a1a;
+  background-color: #0f0f0f;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.forexCard:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.forexCard:active {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.cardContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.leftSection {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 0 0 auto;
+  min-width: 0;
+}
+
+.iconBox {
+  width: 50px;
+  height: 50px;
+  background: transparent;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  overflow: visible;
+}
+
+.flagCircle {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.flagCircle img {
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #000;
+}
+
+.flagLeftImg {
+  z-index: 1;
+  left: -7px;
+}
+
+.flagRightImg {
+  z-index: 2;
+  right: -10px;
+}
+
+.pairInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 80px;
+}
+
+.timeLabel {
+  font-size: 12px;
+  color: #666666;
+  line-height: 1.2;
+}
+
+.pairName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.changeLabel {
+  font-size: 12px;
+  color: #4ade80;
+  line-height: 1.2;
+}
+
+.rightSection {
+  display: flex;
+  justify-content: flex-end;
+  gap: 24px;
+  flex: 1;
+}
+
+.priceGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: right;
+  min-width: 110px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 600;
+  font-family: "Monaco", "Courier New", monospace;
+  line-height: 1.2;
+}
+
+.price.red {
+  color: #ef4444;
+}
+
+.price.green {
+  color: #4ade80;
+}
+
+.label {
+  font-size: 11px;
+  color: #666666;
+  font-family: "Monaco", "Courier New", monospace;
+  line-height: 1.2;
+}
+
+/* Tablet - 768px */
+@media (max-width: 768px) {
+  .forexCard {
+    padding: 14px 16px;
+  }
+
+  .cardContent {
+    gap: 12px;
+  }
+
+  .iconBox {
+    width: 45px;
+    height: 45px;
+  }
+
+  .currencyCode {
+    font-size: 12px;
+  }
+
+  .pairName {
+    font-size: 15px;
+  }
+
+  .rightSection {
+    gap: 16px;
+  }
+
+  .priceGroup {
+    min-width: 95px;
+  }
+
+  .price {
+    font-size: 14px;
+  }
+
+  .label {
+    font-size: 10px;
+  }
+}
+
+/* Mobile - 480px */
+@media (max-width: 480px) {
+  .forexCard {
+    padding: 12px 14px;
+  }
+
+  .cardContent {
+    gap: 10px;
+  }
+
+  .leftSection {
+    gap: 10px;
+  }
+
+  .iconBox {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  .currencyCode {
+    font-size: 11px;
+  }
+
+  .pairInfo {
+    gap: 1px;
+    min-width: 70px;
+  }
+
+  .timeLabel {
+    font-size: 11px;
+  }
+
+  .pairName {
+    font-size: 14px;
+  }
+
+  .changeLabel {
+    font-size: 11px;
+  }
+
+  .rightSection {
+    gap: 12px;
+    flex-shrink: 0;
+  }
+
+  .priceGroup {
+    min-width: 80px;
+  }
+
+  .price {
+    font-size: 13px;
+  }
+
+  .label {
+    font-size: 9px;
+  }
+}
